@@ -1,0 +1,243 @@
+Security threat is best defined as:|A) A weakness in a system|B) A potential cause of an unwanted incident that can harm an asset|C) A security patch|D) A firewall configuration|B
+A vulnerability is:|A) Any attacker on the internet|B) A weakness that can be exploited by a threat|C) An encrypted file|D) A security policy|B
+Risk is commonly calculated as:|A) Threat − Vulnerability|B) Likelihood × Impact|C) Asset ÷ Threat|D) Patch level × bandwidth|B
+Which item is an example of a threat source?|A) Unpatched OS|B) Misconfigured firewall|C) Cybercriminal group|D) Weak password hashing|C
+Which is an example of a vulnerability (not a threat)?|A) Phishing campaign|B) SQL injection flaw in code|C) Insider attacker|D) DDoS botnet|B
+Which of the following best describes “attack vector”?|A) The value of an asset|B) The path/method used to gain unauthorized access|C) A type of antivirus|D) A backup strategy|B
+An exploit is:|A) A security baseline|B) Code/technique that takes advantage of a vulnerability|C) A threat source|D) A log entry|B
+Which is a preventive control?|A) Security training report|B) Firewall blocking inbound ports|C) Incident report|D) Forensic imaging|B
+Which is a detective control?|A) IDS alert on scanning|B) Disabling unused services|C) MFA enrollment|D) Encryption at rest|A
+Which is a corrective control?|A) Least privilege|B) Restoring from backups after ransomware|C) Web application firewall|D) Network segmentation|B
+Defense in depth means:|A) One perfect security tool is enough|B) Multiple layers of security controls are used|C) Security depends on secrecy only|D) No need for monitoring|B
+Least privilege helps most by:|A) Increasing internet speed|B) Limiting damage if an account/device is compromised|C) Replacing encryption|D) Preventing all vulnerabilities|B
+A common reason attackers prefer phishing is:|A) It requires expensive hardware|B) It targets human behavior and bypasses technical controls|C) It always needs zero-days|D) It never works|B
+Which is the strongest general mitigation against password reuse attacks?|A) Password hints|B) Password manager + unique passwords|C) Shorter passwords|D) Shared accounts|B
+Which factor most increases the impact of a vulnerability?|A) Strong monitoring|B) Asset criticality and exposure|C) Documented policies|D) Strong passwords|B
+A vulnerability assessment primarily aims to:|A) Exploit systems to prove compromise|B) Identify and prioritize weaknesses|C) Delete malware|D) Block all traffic|B
+A penetration test differs from vulnerability assessment because it:|A) Only lists vulnerabilities|B) Attempts exploitation to validate impact|C) Never uses tools|D) Only checks physical security|B
+Which output is typically produced by a vulnerability scan?|A) Risk register|B) List of findings with severity (e.g., CVSS)|C) Chain of custody form|D) Encryption keys|B
+CVSS is mainly used to:|A) Encrypt files|B) Score vulnerability severity|C) Route packets|D) Filter spam|B
+A “false positive” in scanning means:|A) Vulnerability is missed|B) Tool reports a vulnerability that isn’t actually present|C) Attack succeeded|D) Patch failed|B
+A “false negative” in scanning means:|A) Tool misses a real vulnerability|B) Tool finds too many issues|C) System is fully secure|D) Logs are deleted|A
+Which is a major limitation of vulnerability scanning?|A) It always exploits successfully|B) It may not find logic flaws or requires context|C) It replaces patching|D) It blocks attacks automatically|B
+Threat modeling is performed primarily to:|A) Increase bandwidth|B) Identify threats/attack paths during design and plan mitigations|C) Remove malware from endpoints|D) Generate passwords|B
+Which is an example of a threat actor category?|A) SQL injection|B) Script kiddie|C) Firewall|D) Patch|B
+An insider threat can be:|A) Only malicious employees|B) Malicious or negligent authorized users|C) Only external attackers|D) Only malware authors|B
+A PUA/PUA (Potentially Unwanted Application) is best described as:|A) Always harmless system tool|B) Software that may be unwanted (ads, tracking) though not always strictly malicious|C) A secure driver|D) A patch|B
+Adware mainly:|A) Encrypts disks|B) Shows unwanted ads and may track user behavior|C) Provides secure VPN|D) Improves integrity checks|B
+Spyware is designed to:|A) Improve CPU performance|B) Secretly monitor/collect user information|C) Patch vulnerabilities|D) Prevent DDoS|B
+Keyloggers primarily steal:|A) IP addresses|B) Keystrokes such as usernames and passwords|C) VLAN IDs|D) File permissions only|B
+Cryptomining malware primarily impacts:|A) Confidentiality|B) Availability/performance by consuming CPU/GPU|C) Integrity only|D) Routing tables|B
+Dialer malware historically:|A) Upgraded Wi-Fi|B) Dialed premium-rate numbers via modem to generate charges|C) Patched browsers|D) Signed drivers|B
+Which is a typical indicator of cryptomining malware on a PC?|A) Lower CPU usage|B) High CPU/GPU usage and overheating/fan noise|C) Faster boot|D) More free disk space|B
+Which is a common indicator of spyware/infostealer infection?|A) Strong MFA enrollment|B) Unknown browser extensions and unusual outbound connections|C) More backups|D) Increased RAM upgrades|B
+Which is a likely sign of botnet infection on an endpoint?|A) No network traffic|B) Periodic “beaconing” to suspicious domains/IPs|C) Faster web browsing|D) Less DNS queries always|B
+Malware is best defined as:|A) Any software used by attackers|B) Malicious code/software that performs unwanted actions on a system|C) Any network packet|D) Only viruses|B
+Which is NOT necessarily malware by itself?|A) Ransomware|B) Worm|C) Phishing|D) Rootkit|C
+A “payload” in malware refers to:|A) Antivirus signature|B) The malicious action performed (e.g., encrypt, steal)|C) Ethernet frame|D) VLAN tag|B
+A “dropper” is malware whose main purpose is to:|A) Provide backups|B) Install/download other malware components|C) Block ads|D) Patch the OS|B
+A “downloader” differs from a dropper because it:|A) Always runs offline|B) Primarily fetches malware from the network|C) Only changes registry|D) Cannot execute files|B
+A “backdoor” provides:|A) Authorized VPN access|B) Unauthorized access bypassing normal authentication|C) Faster routing|D) Better hashing|B
+A RAT (Remote Access Trojan) primarily enables:|A) Disk encryption only|B) Remote control of victim system|C) Secure MFA|D) Packet switching|B
+A rootkit’s primary goal is to:|A) Send spam only|B) Hide malicious activity and maintain privileged access|C) Update drivers|D) Compress files|B
+Why are kernel-mode rootkits dangerous?|A) They cannot persist|B) They can operate with high privileges and hide from many tools|C) They only show ads|D) They improve security|B
+Which is a common rootkit persistence technique?|A) Changing wallpaper|B) Bootkit/UEFI/driver-level persistence|C) Lowering CPU clock|D) Disabling backups|B
+A bootkit is:|A) A backup solution|B) Malware that infects boot process/bootloader|C) A firewall feature|D) A browser extension|B
+A typical indicator of a rootkit may include:|A) Always obvious popups|B) Security tools disabled and hidden processes/files|C) Increased disk encryption strength|D) Automatic patching|B
+Which is a strong mitigation against bootkits/rootkits on modern systems?|A) Disable Secure Boot|B) Secure Boot + trusted boot + signed drivers|C) Use Telnet|D) Disable updates|B
+A Trojan horse is malware that:|A) Self-replicates across networks automatically|B) Disguises as legitimate software to trick users into running it|C) Only infects routers|D) Cannot steal data|B
+Which is a common distribution method for trojans?|A) Official OS updates only|B) Cracked software and fake installers|C) Hardware replacement|D) DNSSEC|B
+Which trojan type focuses on stealing banking credentials?|A) Banking trojan|B) Wiper|C) Screen saver|D) Router firmware|A
+Which trojan type secretly downloads additional malware after installation?|A) Downloader trojan|B) Patch trojan|C) Backup trojan|D) Integrity trojan|A
+Which trojan type creates a hidden remote-control channel?|A) RAT|B) Backup agent|C) DHCP client|D) NTP daemon|A
+A virus is malware that typically:|A) Spreads without a host program|B) Attaches to files/programs and spreads when executed|C) Only spreads via DNS|D) Cannot modify files|B
+A worm differs from a virus because a worm:|A) Must attach to a file|B) Self-replicates automatically, often exploiting network vulnerabilities|C) Requires user to run infected file each time|D) Cannot spread on networks|B
+A macro virus typically infects:|A) BIOS firmware|B) Office documents using macros|C) Router ACLs|D) DNS caches|B
+A boot sector virus targets:|A) Browser cookies|B) Boot sector/MBR (legacy) to load before OS|C) Email headers|D) TLS certificates|B
+A polymorphic virus attempts to:|A) Disable encryption|B) Change its code/signature to evade detection|C) Remove persistence|D) Improve antivirus|B
+A metamorphic virus differs from polymorphic because it:|A) Never changes|B) Rewrites its own code more completely to appear different each time|C) Only changes file names|D) Only changes icons|B
+A stealth virus tries to:|A) Be detected quickly|B) Hide its presence by intercepting system calls/requests|C) Remove itself|D) Improve performance|B
+A major purpose of creating viruses historically has been:|A) Improve business availability|B) Disruption, experimentation, notoriety, or profit|C) Faster encryption|D) Better backups|B
+How does a computer commonly get infected by viruses today?|A) Only via keyboard|B) Opening infected attachments, running untrusted executables, or macro docs|C) Only by installing updates|D) Only by power failure|B
+Which is a common indicator of virus infection?|A) Lower disk activity always|B) Unexpected file changes, crashes, and AV alerts|C) Perfect performance|D) More free storage|B
+Which practice best reduces infection by email-borne malware?|A) Allow all attachments|B) Email filtering + sandboxing + user awareness|C) Disable MFA|D) Use Telnet|B
+Malware on the web is commonly delivered via:|A) Only physical media|B) Drive-by downloads and malvertising|C) Encrypted backups|D) VLAN tagging|B
+A drive-by download occurs when:|A) User manually installs from USB|B) Visiting a site triggers exploit/download without clear consent|C) User runs antivirus|D) User changes password|B
+Malvertising means:|A) Advertising security|B) Malicious ads delivering redirects/exploits|C) Strong marketing|D) DNS signing|B
+Exploit kits are used to:|A) Patch browsers|B) Automate exploitation of client-side vulnerabilities|C) Encrypt data at rest|D) Rotate logs|B
+A common “component” in modular malware is:|A) VLAN trunk|B) Loader + payload + C2 communication module|C) CPU fan|D) Printer driver only|B
+Command-and-Control (C2) is:|A) A backup process|B) Infrastructure malware uses to receive commands and exfiltrate data|C) A hashing method|D) A VLAN feature|B
+Beaconing is:|A) DHCP lease|B) Periodic outbound calls to C2 to check for instructions|C) Disk cleanup|D) MFA prompt|B
+Botnet malware commonly includes which components?|A) Router only|B) Infection mechanism, persistence, C2, and task modules|C) Only UI|D) Only encryption|B
+A botnet is often used for all EXCEPT:|A) DDoS|B) Spam/phishing distribution|C) Residential proxying|D) Improving system performance|D
+Why do attackers like botnets for credential stuffing?|A) They increase lockouts|B) Distributed IPs evade rate limits and reputation checks|C) They patch servers|D) They enforce MFA|B
+Which is a common way malware enters a system?|A) Only via BIOS|B) Phishing attachments/links|C) Only via NAT|D) Only via DHCP|B
+Which is a common way malware enters via software supply chain?|A) User training only|B) Compromised update/package repository|C) Strong code signing|D) Segmentation|B
+A supply chain malware incident primarily affects victims because:|A) Updates are always blocked|B) They trust and install signed/official-looking software|C) DNS fails|D) VLAN hopping|B
+A prevention for supply chain risk includes:|A) Disable verification|B) Code signing verification + secure CI/CD + SBOM|C) Use WEP|D) Disable patching|B
+PUAs commonly include:|A) Secure kernels|B) Toolbars, ad injectors, bundlers|C) Signed OS updates|D) Hardware TPM|B
+A typical effect of PUAs/adware is:|A) Encrypted disks|B) Browser hijacking and privacy loss|C) Better uptime|D) Stronger integrity|B
+“Torrent” risk in malware context is often due to:|A) Built-in encryption|B) Bundled trojans in pirated/cracked downloads|C) MFA|D) Secure boot|B
+Which is a common prevention against malware from torrents/cracks?|A) Disable AV|B) Avoid pirated software; use trusted sources|C) Use Telnet|D) Share admin passwords|B
+Marketing/“bundling” malware distribution means:|A) Secure packaging|B) Legit installers bundling unwanted/adware components|C) DNSSEC|D) IPsec|B
+A key prevention against bundlers is:|A) Click “Next” blindly|B) Custom install + application control/allow-list|C) Disable updates|D) Use WEP|B
+Ransomware typically performs which steps?|A) Patch system then encrypt|B) Encrypt files and demand payment (often after disabling recovery options)|C) Only shows ads|D) Only changes DNS|B
+Modern ransomware operators often do “data exfiltration” to:|A) Improve backups|B) Add extortion pressure by threatening to leak data|C) Reduce impact|D) Increase integrity|B
+Which is a common ransomware propagation method in networks?|A) Strong segmentation|B) Exploiting weak admin credentials and lateral movement|C) DNSSEC|D) HSTS|B
+A key preventive control against ransomware is:|A) No backups|B) Offline/immutable backups with tested restores|C) Disable logging|D) Use Telnet|B
+Which control reduces ransomware success after phishing compromise?|A) Everyone admin|B) Least privilege + application control + EDR|C) Disable patches|D) WEP|B
+Which is an indicator of ransomware execution?|A) More free disk|B) Mass file renaming/encryption and ransom note creation|C) Lower CPU always|D) Better availability|B
+What should be a first response action if ransomware is suspected in an org?|A) Pay immediately|B) Isolate affected systems and begin incident response|C) Delete backups|D) Disable monitoring|B
+A computer worm typically spreads by:|A) User clicking ads only|B) Scanning and exploiting network services automatically|C) Only via USB|D) Only via DNSSEC|B
+A worm outbreak impact often includes:|A) Improved performance|B) Network congestion and rapid compromise of many hosts|C) Better confidentiality|D) Less traffic|B
+Best prevention against worms includes:|A) Delaying patches|B) Patch management, segmentation, and closing unused ports|C) Use default passwords|D) Disable firewall|B
+Rootkits often attempt to disable or evade:|A) DHCP|B) Security tools/AV and system monitoring|C) DNSSEC|D) NTP|B
+A strong detection strategy for rootkits includes:|A) No monitoring|B) EDR + offline scanning + integrity monitoring|C) Use WEP|D) Disable Secure Boot|B
+Spyware can lead to which major impact?|A) Increased uptime|B) Identity theft and account takeover|C) Better confidentiality|D) Faster routing|B
+A strong mitigation against spyware credential theft is:|A) Password reuse|B) MFA/passkeys + session management + endpoint protection|C) Disable updates|D) Use Telnet|B
+Keyloggers can be both:|A) Only hardware|B) Software-based or hardware-based devices|C) Only cloud-based|D) Only routers|B
+A common prevention against software keyloggers is:|A) Disable AV|B) EDR/AV + least privilege + patching|C) Use WEP|D) Disable logging|B
+Cryptomining malware is often delivered by:|A) Signed OS updates only|B) Trojans, malicious scripts, or exploitation of servers|C) Secure boot|D) DNSSEC|B
+A major risk of cryptomining on servers is:|A) Lower CPU|B) Resource exhaustion leading to service degradation and higher cost|C) Stronger integrity|D) Better backups|B
+Botnet infection on home routers often occurs because of:|A) HSTS|B) Default credentials/exposed admin interfaces|C) SIEM|D) VLAN tagging|B
+Prevention for router botnet infection includes:|A) Enable remote admin to internet|B) Change default creds, update firmware, disable UPnP if not needed|C) Use WEP|D) Disable firewall|B
+Which is a common indicator of botnet participation?|A) No outbound traffic|B) Unusual outbound connections and participation in attacks/spam|C) Stronger security|D) Only local logs|B
+A common technique attackers use to distribute malware via email is:|A) Signed patches|B) Weaponized attachments (macros, executables) and links to download|C) DNSSEC|D) VLANs|B
+A common technique attackers use to distribute malware via web is:|A) Secure updates|B) Compromised websites/malvertising leading to drive-by downloads|C) IPsec only|D) HSTS only|B
+A common technique attackers use to distribute malware via removable media is:|A) DNS poisoning|B) Infected USB and social engineering (baiting)|C) TLS downgrade|D) CSRF|B
+Which of the following is an indicator of compromise (IOC) related to malware?|A) New backup schedule|B) Suspicious domain in DNS logs or unknown autorun entries|C) Strong password policy|D) New firewall rule to block malware|B
+Which is a host-based indicator of malware persistence?|A) Lower RAM usage|B) Unknown scheduled tasks/services/startup entries|C) Valid code signing always|D) More disk space|B
+Which is a network-based indicator of malware?|A) No traffic|B) Repeated connections to rare external IPs (beaconing)|C) Perfect DNS hygiene|D) VLAN tagging|B
+A common effect of trojan infection is:|A) Improved performance|B) Installation of additional malware modules|C) Automatic patching|D) Reduced attack surface|B
+The best general prevention stack for malware includes:|A) One tool only|B) Patching + least privilege + EDR/AV + user awareness + backups|C) Disable updates|D) Use default passwords|B
+Why is patching a key prevention method against malware?|A) It weakens systems|B) It closes vulnerabilities exploited for initial access/spread|C) It deletes backups|D) It disables MFA|B
+Which vulnerability is most associated with “unpatched software” risk?|A) Human behavior only|B) Known CVEs that attackers can exploit|C) Strong passwords|D) MFA|B
+Which is an example of “misconfiguration” vulnerability?|A) AES-256|B) Exposed RDP without MFA to the internet|C) Secure boot|D) DNSSEC enabled|B
+Which prevention reduces risk from exposed remote services like RDP?|A) Expose to all|B) VPN/Zero Trust + MFA + allow-list + monitoring|C) Disable logs|D) Use WEP|B
+Which is the best description of “attack surface”?|A) CPU temperature|B) All possible entry points (ports, services, users, code paths)|C) Only firewall rules|D) Only backups|B
+Reducing attack surface includes:|A) Enabling all services|B) Disabling unused services/ports and removing unnecessary software|C) Sharing admin accounts|D) Disabling patching|B
+A common effect of malware that modifies system files is:|A) Better integrity|B) Integrity loss and system instability|C) Faster boot|D) Stronger encryption|B
+Which malware category is primarily designed for stealth and long-term access?|A) Rootkit|B) Adware|C) Dialer|D) Wallpaper changer|A
+Which malware is most directly associated with “remote control” of victim machine?|A) RAT|B) Backup tool|C) DHCP|D) DNSSEC|A
+Which malware commonly turns a device into part of a larger controlled network?|A) Bot|B) HSTS|C) VLAN|D) Patch|A
+Which is a common prevention to stop malware from reaching its C2 servers?|A) Allow any outbound|B) Egress filtering + DNS filtering/sinkholing|C) Disable monitoring|D) Use Telnet|B
+If an infostealer is suspected, a correct containment action is:|A) Ignore it|B) Revoke sessions/tokens and reset passwords from a clean device|C) Disable MFA|D) Share passwords|B
+Which is a typical effect of spyware on confidentiality?|A) Improves confidentiality|B) Causes data leakage and privacy invasion|C) Has no effect|D) Only improves performance|B
+Which is a realistic reason malware authors create polymorphic/metamorphic code?|A) Easier detection|B) Evasion of signature-based detection|C) Stronger backups|D) Better patching|B
+A strong prevention against signature-evasive malware is:|A) Signature AV only|B) Behavior-based EDR + application control|C) Disable logs|D) Use WEP|B
+Which best describes “indicators of attack” vs “indicators of compromise”?|A) Both are identical|B) IOA = suspicious behaviors; IOC = artifacts proving compromise|C) IOA = only file hashes; IOC = only behavior|D) None|B
+A common IOA for ransomware is:|A) One file open|B) Rapid file encryption activity and shadow copy deletion attempts|C) DHCP renewal|D) NTP sync|B
+A common IOC for ransomware is:|A) New VLAN|B) Ransom note file and encrypted file extensions|C) Updated OS|D) Strong MFA|B
+Which is the best prevention against “users executing unknown attachments”?|A) Disable training|B) Security awareness + attachment sandboxing + least privilege|C) Use Telnet|D) Disable email security|B
+Which is a typical effect of adware/PUAs in browsers?|A) Better performance|B) Homepage/search hijack and injected ads|C) Stronger TLS|D) Stronger DNSSEC|B
+A common prevention against malicious browser extensions is:|A) Allow any extension|B) Extension allow-list and permission review|C) Disable updates|D) Use WEP|B
+Which of the following is a likely threat source for malware creation and distribution?|A) Patch management team|B) Organized cybercrime|C) Encrypted backups|D) Secure boot|B
+A threat “likelihood” is influenced by:|A) Only asset value|B) Exposure, attacker capability, and existing controls|C) Only CPU speed|D) Only VLAN count|B
+A threat “impact” is influenced by:|A) Only number of users|B) Asset criticality, data sensitivity, and downtime cost|C) Only MAC address|D) Only DNS TTL|B
+Which best describes a “risk register”?|A) Router config|B) Document listing risks, owners, and treatments|C) Malware list|D) Password file|B
+Which control specifically reduces impact of malware even if it runs as a user?|A) Give admin rights|B) Least privilege + application sandboxing|C) Disable backups|D) Use WEP|B
+Which is the most effective user-level prevention against malware from untrusted software installs?|A) Download any crack|B) Install only from trusted/verified sources|C) Disable antivirus|D) Turn off updates|B
+Which Trojan type focuses on silently giving attackers remote interactive control of a victim machine?|A) Banking Trojan|B) RAT (Remote Access Trojan)|C) Wiper|D) Logic bomb|B
+Which Trojan type primarily installs additional malware payloads already bundled inside it (offline)?|A) Dropper|B) DNS resolver|C) Firewall|D) Sandbox|A
+Which Trojan type primarily fetches the next-stage payload from the internet after execution?|A) Downloader|B) Boot sector virus|C) Worm|D) Patch|A
+Which Trojan type is most associated with stealing credentials from web browsers and forms?|A) Infostealer|B) DHCP agent|C) NTP client|D) VLAN tagger|A
+A banking Trojan commonly performs which action?|A) Optimizes CPU|B) Web-injects/steals banking sessions and credentials|C) Improves firewall rules|D) Creates backups|B
+Which Trojan type turns an infected device into a proxy/residential gateway for criminals?|A) Proxy Trojan|B) Macro virus|C) Bootkit|D) Screen saver|A
+A “loader” in malware terminology is used to:|A) Write policies|B) Load/decrypt and execute the next-stage payload in memory|C) Increase MTU|D) Reboot router|B
+Fileless malware commonly means:|A) Malware that cannot run|B) Malware that runs mostly in memory using legitimate tools (PowerShell/WMI)|C) Malware with no network|D) Malware stored only on USB|B
+A key challenge of fileless malware for defenders is that it:|A) Always creates many files|B) Leaves fewer traditional file-based artifacts/signatures|C) Is always blocked by firewalls|D) Cannot persist|B
+A common prevention against script-based/fileless attacks is:|A) Allow all scripts|B) Restrict PowerShell/macros, enable logging, use EDR behavior detection|C) Disable monitoring|D) Use WEP|B
+Which malware category is designed primarily to destroy data without demanding payment?|A) Wiper|B) Adware|C) VPN|D) DNSSEC|A
+A common indicator of wiper malware is:|A) Ransom note|B) Rapid file deletion/overwrite and system failure without recovery path|C) New backups created|D) Lower CPU usage|B
+Which is the BEST description of a “logic bomb”?|A) Always self-replicating malware|B) Malicious code triggered by a specific event/time/condition|C) A DDoS method|D) A VPN feature|B
+A common example trigger for a logic bomb is:|A) DNS query|B) Employee termination date|C) VLAN change|D) TLS handshake|B
+Which malware often modifies system settings to display advertisements and redirect browsers?|A) Rootkit|B) Adware/PUA|C) Worm|D) HSTS|B
+A browser hijacker typically changes:|A) CPU voltage|B) Homepage/default search and injects ads|C) RAM type|D) BIOS firmware|B
+Which is a major privacy impact of adware/spyware?|A) Reduced logs|B) Tracking user behavior and sending data to third parties|C) Increased encryption|D) Better uptime|B
+A PUA is often installed via:|A) Secure OS update only|B) Bundled installers (“optional offers”) and deceptive prompts|C) DNSSEC|D) VLAN trunking|B
+Best user practice to reduce PUA installation is:|A) Always click Next|B) Use custom install and decline bundled offers|C) Disable antivirus|D) Turn off updates|B
+A “packer” is used in malware to:|A) Increase clarity of code|B) Compress/obfuscate executable to evade detection|C) Improve backups|D) Verify certificates|B
+A common effect of packers/obfuscation is:|A) Easier signature detection|B) Harder static analysis and signature matching|C) Automatic removal|D) Better integrity|B
+Which detection approach helps against obfuscated malware?|A) Only file hashes|B) Behavior analysis/sandboxing/EDR|C) Disable monitoring|D) WEP|B
+Which best explains “social engineering” in malware delivery?|A) Exploiting CPU bugs|B) Manipulating people to run/install malware or reveal data|C) Changing MTU|D) Encrypting logs|B
+Which social engineering technique uses a fake identity/scenario to gain trust?|A) Pretexting|B) Hashing|C) NAT|D) VLAN hopping|A
+Baiting attacks often rely on:|A) Secure boot|B) Curiosity/greed (e.g., free USB or download)|C) DNSSEC|D) Firewall ACLs|B
+A common prevention for baiting via USB is:|A) Enable AutoRun|B) Disable AutoRun and control USB devices|C) Disable backups|D) Use Telnet|B
+Phishing emails often try to create:|A) Calm decision-making|B) Urgency/fear to reduce careful verification|C) Better encryption|D) Longer passwords|B
+A “watering hole” attack is most likely when attackers:|A) Guess passwords randomly|B) Compromise websites frequently visited by target group|C) Upgrade routers|D) Use only USB|B
+Best defense against watering-hole attacks includes:|A) Disable browser updates|B) Web filtering + patching browsers/plugins + least privilege|C) Use WEP|D) Disable EDR|B
+“Malware on the web” often spreads through:|A) RAID|B) Malvertising and exploit kits|C) Strong TLS|D) Disk encryption|B
+A drive-by download is more likely to succeed when:|A) Browser is fully patched|B) Browser/plugins are unpatched and vulnerable|C) User uses MFA|D) DNSSEC enabled|B
+A primary mitigation for drive-by downloads is:|A) Delay patches|B) Patch browser/OS and remove unnecessary plugins|C) Use Telnet|D) Disable firewall|B
+Which is an example of “malware distribution” via messaging apps?|A) NTP sync|B) Malicious APK/links sent through chat|C) VLAN tagging|D) DNSSEC|B
+A common delivery method for ransomware in enterprises is:|A) Secure backup|B) Phishing + macro/doc, or RDP compromise, or exploitation|C) HSTS|D) DNSSEC|B
+Ransomware groups often prefer RDP exposure because it:|A) Forces encryption|B) Allows direct interactive access for deployment|C) Improves patching|D) Prevents lateral movement|B
+A major prevention for ransomware via RDP is:|A) Expose 3389 to all|B) VPN/Zero Trust + MFA + restrict by IP + monitoring|C) Use default creds|D) Disable SIEM|B
+A common ransomware technique before encryption is to:|A) Improve backups|B) Delete shadow copies/disable recovery to prevent rollback|C) Enable HSTS|D) Increase CVSS|B
+Which Windows feature can help protect against unauthorized driver/rootkit installation?|A) Disable signing|B) Driver signing enforcement and Secure Boot|C) Telnet|D) WEP|B
+A rootkit that lives in firmware (UEFI) is dangerous because it:|A) Is easy to remove|B) Can survive OS reinstall and persist deeply|C) Only shows ads|D) Cannot run|B
+Which is generally the MOST reliable approach for recovering from firmware-level rootkit?|A) Delete browser history|B) Reflash firmware/replace hardware + validate chain of trust|C) Change wallpaper|D) Disable DNS|B
+Which is a key difference between spyware and adware?|A) Spyware focuses on secret data collection; adware focuses on ads (often with tracking)|B) Adware always encrypts files|C) Spyware is always legal|D) No difference|A
+Infostealers commonly steal which items?|A) Only CPU usage|B) Browser saved passwords, cookies, autofill, crypto wallets|C) VLAN IDs only|D) DNSSEC keys only|B
+A common effect of cookie theft is:|A) Increased integrity|B) Session hijacking, sometimes bypassing MFA|C) Better encryption|D) Stronger passwords|B
+A strong mitigation against session hijacking is:|A) Long-lived sessions|B) Secure/HttpOnly cookies + short sessions + reauth for sensitive actions|C) Use HTTP|D) Disable TLS|B
+What does “persistence” mean in malware context?|A) Temporary execution only|B) Ability to survive reboot and remain present|C) Only network scanning|D) Only encryption|B
+Common persistence locations on Windows include:|A) DNS cache|B) Scheduled tasks, services, Run registry keys|C) VLAN table|D) ARP cache only|B
+A common IOC for persistence is:|A) New keyboard|B) Unknown startup entry or scheduled task|C) More disk space|D) Faster internet|B
+A worm’s “propagation” step typically involves:|A) Only phishing|B) Scanning networks for vulnerable hosts|C) Signing updates|D) Encrypting backups|B
+A strong mitigation against worm propagation is:|A) Flat network|B) Segmentation and internal firewalling (east-west control)|C) Default passwords|D) Disable monitoring|B
+A virus is usually activated when:|A) Network cable unplugged|B) Infected host file/program is executed|C) DHCP renews|D) NTP syncs|B
+Which virus type infects executable files (.exe) and runs when they run?|A) File infector|B) Bootkit|C) Spyware|D) NAT|A
+Which virus type specifically targets system boot process (legacy)?|A) Boot sector virus|B) Cookie stealer|C) Dialer|D) DLP|A
+Macro viruses typically spread through:|A) SMB scanning|B) Document sharing/email attachments with macros enabled|C) DNS tunneling|D) VLAN hopping|B
+A key prevention against macro malware is:|A) Enable all macros|B) Block macros from the internet; allow only signed macros|C) Disable EDR|D) Use WEP|B
+A polymorphic virus attempts to evade detection by:|A) Removing encryption|B) Changing its appearance/signature while keeping function|C) Deleting itself|D) Reducing spread|B
+Metamorphic malware goes further by:|A) Only changing file name|B) Rewriting its own code structure significantly|C) Using only DNS|D) Disabling patching|B
+Which is a common motivation for creating worms/viruses today?|A) Academic only|B) Profit (botnets, ransomware), disruption, espionage|C) Better routing|D) Improve availability|B
+Which is an indicator of a worm outbreak in an enterprise?|A) Lower internal traffic|B) Sudden spike in scanning/connection attempts across many hosts|C) More backups|D) Stronger TLS|B
+A key containment step during worm outbreak is:|A) Disable all patches|B) Isolate affected segments/hosts and block exploit traffic|C) Share admin creds|D) Disable SIEM|B
+“Threat” vs “vulnerability” relationship is best described as:|A) Unrelated concepts|B) Threat exploits vulnerability to impact an asset|C) Vulnerability patches threat|D) Threat is a control|B
+A vulnerability can be:|A) Only software bug|B) Software bug, misconfiguration, weak process, or human error|C) Only hardware|D) Only network cable|B
+Which is an example of process vulnerability?|A) AES-256|B) No change management for production systems|C) TLS 1.3|D) DNSSEC|B
+Which is an example of human vulnerability?|A) SIEM|B) User clicks phishing link|C) VLAN|D) NAT|B
+Threat sources can include:|A) Only hackers|B) Humans, organizations, and natural/environmental events|C) Only malware|D) Only insiders|B
+Which is an example of non-human threat source?|A) Insider stealing data|B) Flood/fire affecting data center|C) Phishing email|D) SQL injection|B
+Which is a common goal of vulnerability assessment remediation prioritization?|A) Fix lowest risk first always|B) Focus on high severity + high exposure + exploited-in-wild|C) Ignore internet-facing systems|D) Disable scanning|B
+What does “attack surface reduction” include?|A) Enabling unnecessary services|B) Removing unused software, closing ports, hardening configs|C) Sharing admin passwords|D) Disabling updates|B
+Misconfiguration of cloud storage commonly leads to:|A) Better integrity|B) Data exposure/breach|C) Stronger MFA|D) Lower risk|B
+A key prevention for public cloud storage exposure is:|A) Public ACLs|B) Least privilege IAM + periodic audits + monitoring|C) Disable logs|D) Use WEP|B
+Which best describes vulnerability management lifecycle?|A) Scan once and stop|B) Discover, assess, prioritize, remediate, verify, monitor|C) Only install antivirus|D) Only train users|B
+Why is verification important after patching/remediation?|A) It wastes time|B) Ensures the vulnerability is actually fixed and no regressions|C) Disables logging|D) Removes backups|B
+A common weakness exploited by attackers to install malware is:|A) Strong application allow-list|B) Users with local admin rights everywhere|C) Secure boot|D) Code signing|B
+A mitigation to reduce malware installation rights is:|A) Give admin to all|B) Remove local admin; use privilege elevation tools|C) Disable MFA|D) Use HTTP|B
+Which control is most useful to prevent execution of unknown binaries in enterprises?|A) Disable logging|B) Application allow-listing (e.g., AppLocker/WDAC)|C) Use Telnet|D) Open SMB|B
+A common way malware hides its C2 is:|A) Use plain FTP only|B) Use HTTPS or DNS to blend with normal traffic|C) Use only ICMP broadcast|D) Use no network|B
+A mitigation against DNS-based C2 includes:|A) Allow any resolver|B) Force DNS through controlled resolvers + logging + block known bad domains|C) Disable DNS logs|D) Use WEP|B
+A mitigation against HTTPS-based C2 often relies on:|A) No monitoring|B) Destination reputation + traffic analytics + EDR telemetry|C) Disabling firewall|D) Using Telnet|B
+Which is the best example of “Indicator of Attack (IOA)” for malware?|A) File hash of known malware|B) Unusual PowerShell spawning from Office document|C) Ransom note file name|D) Encrypted extension|B
+Which is the best example of “Indicator of Compromise (IOC)” for malware?|A) Suspicious behavior only|B) Known malicious domain or file hash observed on host|C) User training|D) Patch schedule|B
+Ransomware “impact” is primarily on:|A) Availability (and sometimes confidentiality via theft)|B) Only integrity|C) Only routing|D) Only Wi-Fi|A
+An important prevention to reduce ransomware blast radius is:|A) One shared admin password|B) Separate admin tiers and restrict lateral admin tools|C) Disable backups|D) Enable macros|B
+Which is a common attacker technique to spread ransomware inside a domain?|A) Secure updates|B) Using stolen admin creds with PsExec/WMI/Scheduled tasks|C) DNSSEC|D) HSTS|B
+A mitigation for credential theft used for ransomware spread is:|A) Store passwords in plaintext|B) Protect LSASS, disable/limit NTLM, enforce MFA for admin|C) Disable EDR|D) Use WEP|B
+Which is a key prevention for identity theft caused by infostealers?|A) Password reuse|B) MFA/passkeys + revoke sessions + monitor logins|C) Disable updates|D) Use Telnet|B
+A common “effect” of spyware in organizations is:|A) More uptime|B) Data leakage and compliance violations|C) Stronger integrity|D) Faster patching|B
+Which technique attackers use to make malware look legitimate?|A) Remove icons|B) Code signing with stolen certificates or lookalike branding|C) Increase logging|D) Disable encryption|B
+A mitigation against fake signed malware includes:|A) Trust any signature|B) Certificate reputation checks and allow-listing trusted publishers|C) Disable patching|D) Use WEP|B
+Which is a common effect of botnet infection on a home PC?|A) Better performance|B) Device used for DDoS/spam/proxying without owner knowledge|C) Stronger MFA|D) Reduced network usage|B
+Which prevention best reduces botnet recruitment at user level?|A) Disable updates|B) Patch OS/router, strong passwords, avoid untrusted downloads, AV/EDR|C) Use Telnet|D) Turn off firewall|B
+Which is a common threat source for PUAs/adware distribution?|A) OS vendor|B) Aggressive marketing affiliates and shady download sites|C) Security team|D) TPM|B
+Why do attackers bundle PUAs with legitimate-looking apps?|A) It reduces installs|B) It increases install rate and monetization via ads/tracking|C) It strengthens security|D) It patches vulnerabilities|B
+A key prevention against “bundled installers” is:|A) Express install always|B) Custom install + decline extras + download from vendor site|C) Disable AV|D) Use WEP|B
+Which malware type is most associated with “stealth + privilege + hiding processes”?|A) Rootkit|B) Adware|C) Dialer|D) Macro virus|A
+A rootkit can operate at which levels?|A) Only application|B) User-mode, kernel-mode, boot/firmware|C) Only network|D) Only physical|B
+Why are rootkits hard to remove compared to typical adware?|A) They are always visible|B) They can hook OS/kernel and hide from normal tools|C) They never persist|D) They only change homepage|B
+Which “assessment” helps identify security weaknesses without exploitation (generally)?|A) Vulnerability assessment|B) DDoS|C) Phishing|D) Rootkit|A
+Which “assessment” typically includes exploitation attempts to demonstrate real impact?|A) Penetration test|B) Asset inventory|C) Patch deployment|D) Backup testing|A
+In vulnerability management, “compensating control” means:|A) Turning off security|B) Alternate control to reduce risk when patching isn’t possible|C) Ignoring risk|D) Only backups|B
+Example of compensating control for unpatched web vulnerability is:|A) Do nothing|B) WAF virtual patch + restrict access + monitoring|C) Enable macros|D) Use Telnet|B
+“Threat intelligence” is used to:|A) Increase malware|B) Inform defenses using info on attacker tactics/IOCs/actors|C) Disable SIEM|D) Reduce logs|B
+Which is a common malware distribution technique using “search engine poisoning”?|A) DNSSEC|B) Malicious SEO leading to fake downloads|C) IPsec|D) VLAN|B
+A mitigation against fake download sites includes:|A) Disable browser updates|B) User training + safe browsing + allow-list software sources|C) Use Telnet|D) WEP|B
+A common entry method for malware on Android is:|A) Official Play Store only|B) Sideloaded APKs from unknown sources|C) Secure boot|D) DNSSEC|B
+A mitigation against sideloaded malware is:|A) Enable unknown sources|B) Restrict unknown sources and use mobile security controls|C) Disable updates|D) Use WEP|B
